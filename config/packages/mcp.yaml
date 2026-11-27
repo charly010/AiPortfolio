@@ -1,0 +1,15 @@
+mcp:
+    servers:
+        default:
+            name: 'AiPortfolio'
+            version: '1.0.0'
+            description: 'My Symfony MCP server'
+
+            transports:
+                stdio: true
+                http: true
+
+            http:
+                path: /_mcp
+
+            registry: '*'
